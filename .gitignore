@@ -1,0 +1,12 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+
+# Never commit exported scan reports, configs with secrets, or keys
+*.pdf
+*.key
+*.pem
+.env
