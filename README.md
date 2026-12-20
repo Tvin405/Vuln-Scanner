@@ -2,6 +2,8 @@
 
 Deploying **Greenbone Community Edition (OpenVAS)** in a Proxmox VM, running unauthenticated and credentialed scans against my home network, patching what it found, and re-scanning to prove the fix.
 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
+
 **Author:** Ty Iorfino · **Date:** October 2025
 
 ![Greenbone](https://img.shields.io/badge/Greenbone-Community_Edition-66c430) ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-VE_9.0-E57000?logo=proxmox&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04_LTS-E95420?logo=ubuntu&logoColor=white)
@@ -187,3 +189,10 @@ After these changes, ping, Nmap (135/445 open) and the SMB login all worked:
 - [Greenbone Community Documentation](https://greenbone.github.io/docs/latest/)
 - [Greenbone Community Containers guide](https://greenbone.github.io/docs/latest/22.4/container/index.html)
 - [Proxmox VE Documentation](https://pve.proxmox.com/wiki/Main_Page)
+
+---
+
+## License
+Text, diagrams and screenshots © 2025 Ty Iorfino, licensed under [CC BY 4.0](LICENSE). You're free to share and adapt this write-up, including commercially, as long as you give credit and link back to this repo.
+
+Product names, logos and UI shown in screenshots belong to their respective owners.
